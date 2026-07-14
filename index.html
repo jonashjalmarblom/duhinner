@@ -340,47 +340,6 @@
       line-height: 1.2;
     }
 
-    /* =====================================================
-       CHATBOT
-    ===================================================== */
-    #chatbot {
-      background: var(--cream);
-      padding-block: 6rem;
-      position: relative;
-    }
-
-    #chatbot::after {
-      content: '';
-      position: absolute;
-      bottom: -1px; left: 0; right: 0;
-      height: 60px;
-      background: var(--mint);
-      clip-path: polygon(100% 0, 100% 100%, 0 100%);
-    }
-
-    .chatbot-inner {
-      max-width: 720px;
-      margin-inline: auto;
-      text-align: center;
-    }
-
-    .chatbot-inner h2 {
-      font-size: clamp(1.8rem, 3vw, 2.5rem);
-      margin-bottom: 0.75rem;
-    }
-
-    .chatbot-inner > p {
-      color: var(--text-muted);
-      margin-bottom: 2rem;
-    }
-
-    .chatbot-frame {
-      width: 100%;
-      height: 620px;
-      border: none;
-      border-radius: 16px;
-      box-shadow: 0 12px 48px rgba(28,31,76,0.14);
-    }
 
     /* =====================================================
        OM MIG
@@ -442,14 +401,6 @@
       position: relative;
     }
 
-    #boken::after {
-      content: '';
-      position: absolute;
-      bottom: -1px; left: 0; right: 0;
-      height: 60px;
-      background: var(--cream);
-      clip-path: polygon(0 0, 100% 100%, 0 100%);
-    }
 
     .boken-inner {
       display: grid;
@@ -937,7 +888,7 @@
       <ul class="nav-links" id="nav-links">
         <li><a href="#quiz">Testa dig</a></li>
         <li><a href="#boken">Boken</a></li>
-        <li><a href="#chatbot">Fråga boken</a></li>
+
         <li><a href="#om-mig">Författaren</a></li>
         <li><a href="#forelasning">Föreläsningar</a></li>
         <li><a href="#kontakt">Kontakt</a></li>
@@ -1082,24 +1033,6 @@
     </div>
   </section>
 
-
-  <!-- ================================================
-       CHATBOT
-  ================================================= -->
-  <section id="chatbot">
-    <div class="wrap">
-      <div class="chatbot-inner">
-        <h2>Nyfiken på innehållet?</h2>
-        <p>Ställ en fråga om Du Hinner!</p>
-        <iframe
-          src="https://duhinner-chat.onrender.com/chat-widget.html"
-          class="chatbot-frame"
-          title="Fråga om Du Hinner!"
-          loading="lazy"
-        ></iframe>
-      </div>
-    </div>
-  </section>
 
 
   <!-- ================================================
