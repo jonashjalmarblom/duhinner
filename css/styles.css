@@ -215,6 +215,7 @@ nav {
   align-items: center;
   gap: 1.25rem;
   position: relative;
+  width: 100%;
 }
 
 .hero-book img {
@@ -617,7 +618,7 @@ footer {
     gap: 2.5rem;
   }
 
-  .hero-book { order: -1; gap: 1rem; }
+  .hero-book { order: -1; gap: 1rem; width: 100%; }
 
   .hero-book img { width: min(170px, 42%); }
 
