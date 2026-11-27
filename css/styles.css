@@ -212,11 +212,13 @@ nav {
 .hero-book {
   display: flex;
   justify-content: center;
+  align-items: center;
+  gap: 1.25rem;
   position: relative;
 }
 
 .hero-book img {
-  width: min(320px, 80%);
+  width: min(230px, 44%);
   border-radius: 4px;
   box-shadow: 0 20px 60px rgba(26, 29, 74, 0.2);
   transform: rotate(2deg);
@@ -224,6 +226,8 @@ nav {
 }
 
 .hero-book img:hover { transform: rotate(0deg) scale(1.02); }
+.hero-book img.cover-zh { transform: rotate(-2.5deg); }
+.hero-book img.cover-zh:hover { transform: rotate(0deg) scale(1.02); }
 
 /* ── Om boken ────────────────────────────────────────────── */
 .om-boken {
@@ -613,9 +617,9 @@ footer {
     gap: 2.5rem;
   }
 
-  .hero-book { order: -1; }
+  .hero-book { order: -1; gap: 1rem; }
 
-  .hero-book img { width: min(240px, 60%); }
+  .hero-book img { width: min(170px, 42%); }
 
   .footer-inner { flex-direction: column; align-items: flex-start; }
 

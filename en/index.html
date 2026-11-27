@@ -265,16 +265,20 @@
     .hero-book {
       position: relative;
       flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
     }
     .hero-book img {
-      width: 100%;
-      max-width: 380px;
+      width: min(230px, 44%);
       border-radius: 4px;
       box-shadow: 0 24px 64px rgba(28,31,76,0.22);
       transform: rotate(2.5deg);
       transition: transform .4s;
     }
     .hero-book img:hover { transform: rotate(0deg) scale(1.03); }
+    .hero-book img.cover-zh { transform: rotate(-2.5deg); }
+    .hero-book img.cover-zh:hover { transform: rotate(0deg) scale(1.03); }
 
     .hero-announce {
       background: rgba(255,255,255,0.75);
@@ -773,8 +777,8 @@
         text-align: center;
         padding-block: 3.5rem 6rem;
       }
-      .hero-book { display: flex; justify-content: center; }
-      .hero-book img { transform: none; width: min(360px, 80vw); }
+      .hero-book { display: flex; justify-content: center; gap: 1rem; }
+      .hero-book img { transform: none; width: min(170px, 42vw); }
 
       .om-mig-inner {
         grid-template-columns: 1fr;
@@ -825,10 +829,11 @@
       <div class="hero-inner">
         <div class="hero-book">
           <img src="../images/du-hinner.jpg" alt="Book cover: Du Hinner! Take Control of Your Time by Jonas Hjalmar Blom" />
+          <img class="cover-zh" src="../images/du-hinner-kinesiska.jpg" alt="Chinese edition cover — Taiwan, Hong Kong &amp; Macau" />
         </div>
         <p class="hero-announce">
           <strong>Coming soon</strong>
-          <span>Published in Chinese — Taiwan &amp; Hong Kong, 2027</span>
+          <span>Published in Chinese in December 2026 — Taiwan, Hong Kong &amp; Macau</span>
         </p>
       </div>
     </div>
