@@ -1,0 +1,1239 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Du Hinner! 其实你不缺时间 — 掌控你的时间</title>
+  <meta name="description" content="你的时间其实比你想象的多。心理学家、研究者兼讲师 Jonas Hjalmar Blom，带你理解我们如何感知、使用和珍惜自己的时间。" />
+  <meta property="og:title" content="Du Hinner! 其实你不缺时间 — 掌控你的时间" />
+  <meta property="og:description" content="你的时间比你想象的多——Jonas Hjalmar Blom 的著作与讲座。" />
+  <meta property="og:image" content="https://duhinner.se/images/du-hinner.jpg" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta property="og:url" content="https://duhinner.se/zh/" />
+  <link rel="canonical" href="https://duhinner.se/zh/" />
+  <link rel="alternate" hreflang="sv" href="https://duhinner.se/" />
+  <link rel="alternate" hreflang="en" href="https://duhinner.se/en/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://duhinner.se/zh/" />
+  <link rel="alternate" hreflang="x-default" href="https://duhinner.se/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "Du Hinner! 其实你不缺时间 — Ta makten över din tid",
+    "description": "你的时间其实比你想象的多。心理学家、研究者兼讲师 Jonas Hjalmar Blom，带你理解我们如何感知、使用和珍惜自己的时间。",
+    "author": {
+      "@type": "Person",
+      "name": "Jonas Hjalmar Blom"
+    },
+    "isbn": "9789180067096",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Bazar"
+    },
+    "inLanguage": "zh-Hans",
+    "url": "https://duhinner.se/zh/",
+    "image": "https://duhinner.se/images/du-hinner.jpg"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --mint:        #E0EDCC;
+      --mint-dark:   #cde0b4;
+      --orange:      #E8481E;
+      --orange-glow: rgba(232, 72, 30, 0.20);
+      --navy:        #1C1F4C;
+      --navy-soft:   #2a2e5e;
+      --white:       #ffffff;
+      --cream:       #FAFAF8;
+      --text:        #1C1F4C;
+      --text-muted:  #5a5d7a;
+      --max-w:       1080px;
+      --r:           10px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      color: var(--text);
+      background: var(--cream);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      line-height: 1.1;
+      color: var(--navy);
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { display: block; max-width: 100%; }
+
+    .wrap {
+      width: min(var(--max-w), 100% - 2.5rem);
+      margin-inline: auto;
+    }
+
+    .label {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 0.6rem;
+    }
+
+    /* ── Buttons ─────────────────────────────────────── */
+    .btn {
+      display: inline-block;
+      padding: 0.8rem 2rem;
+      border-radius: 50px;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      border: none;
+      transition: transform .2s, box-shadow .2s;
+      white-space: nowrap;
+    }
+    .btn:hover { transform: translateY(-2px); }
+
+    .btn-orange {
+      background: var(--orange);
+      color: #fff;
+      box-shadow: 0 4px 18px var(--orange-glow);
+    }
+    .btn-orange:hover { box-shadow: 0 8px 28px var(--orange-glow); }
+
+    .btn-navy {
+      background: var(--navy);
+      color: #fff;
+    }
+    .btn-navy:hover { box-shadow: 0 8px 24px rgba(28,31,76,0.25); }
+
+    .btn-outline-navy {
+      background: transparent;
+      color: var(--navy);
+      border: 2px solid var(--navy);
+    }
+    .btn-outline-navy:hover { background: var(--navy); color: #fff; }
+
+    .btn-outline-white {
+      background: transparent;
+      color: #fff;
+      border: 2px solid rgba(255,255,255,0.6);
+    }
+    .btn-outline-white:hover { background: rgba(255,255,255,0.12); }
+
+    .btn-mint {
+      background: var(--mint);
+      color: var(--navy);
+    }
+    .btn-mint:hover { box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
+
+    .btn-cream {
+      background: var(--cream);
+      color: var(--navy);
+    }
+    .btn-cream:hover { box-shadow: 0 8px 24px rgba(0,0,0,0.1); }
+
+    .btn-white {
+      background: #fff;
+      color: var(--orange);
+      font-weight: 700;
+    }
+    .btn-white:hover { box-shadow: 0 8px 24px rgba(0,0,0,0.15); }
+
+    /* =====================================================
+       NAVIGATION
+    ===================================================== */
+    nav {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 200;
+      background: var(--navy);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 58px;
+      padding-inline: 1.5rem;
+      max-width: var(--max-w);
+      margin-inline: auto;
+    }
+
+    .nav-logo {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      font-size: 1.25rem;
+      color: #fff;
+      letter-spacing: -0.01em;
+    }
+    .nav-logo em { color: var(--orange); font-style: normal; }
+
+    .nav-links {
+      display: flex;
+      gap: 2.2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.8);
+      transition: color .2s;
+    }
+    .nav-links a:hover { color: var(--orange); }
+
+    .nav-links .nav-lang {
+      font-size: 1.25rem;
+      text-transform: none;
+      letter-spacing: 0;
+      line-height: 1;
+    }
+    .nav-links .nav-lang:hover { color: rgba(255,255,255,0.8); }
+
+    .nav-burger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+    }
+    .nav-burger span {
+      display: block;
+      width: 24px; height: 2px;
+      background: #fff;
+      border-radius: 2px;
+      transition: transform .3s, opacity .3s;
+    }
+
+    /* =====================================================
+       HERO
+    ===================================================== */
+    #hero {
+      min-height: 100svh;
+      background: var(--mint);
+      display: flex;
+      align-items: center;
+      padding-top: 58px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    #hero::before {
+      content: '';
+      position: absolute;
+      right: -80px; top: 50%;
+      transform: translateY(-50%);
+      width: 520px; height: 520px;
+      background: var(--orange);
+      opacity: 0.08;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    #hero::after {
+      content: '';
+      position: absolute;
+      bottom: -1px; left: 0; right: 0;
+      height: 70px;
+      background: var(--cream);
+      clip-path: polygon(0 100%, 100% 0, 100% 100%);
+    }
+
+    .hero-inner {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+      padding-block: 5rem 7rem;
+    }
+
+    .hero-book {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 1.25rem;
+      width: 100%;
+    }
+    .hero-book img {
+      width: min(230px, 44%);
+      border-radius: 4px;
+      box-shadow: 0 24px 64px rgba(28,31,76,0.22);
+      transform: rotate(2.5deg);
+      transition: transform .4s;
+    }
+    .hero-book img:hover { transform: rotate(0deg) scale(1.03); }
+    .hero-book img.cover-zh { transform: rotate(-2.5deg); }
+    .hero-book img.cover-zh:hover { transform: rotate(0deg) scale(1.03); }
+
+    .hero-announce {
+      background: rgba(255,255,255,0.75);
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--r) var(--r) 0;
+      padding: 1.1rem 1.6rem;
+      max-width: 420px;
+      line-height: 1.3;
+    }
+    .hero-announce strong {
+      display: block;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 0.35rem;
+    }
+    .hero-announce span {
+      display: block;
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      font-size: clamp(1.3rem, 2.5vw, 1.7rem);
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+
+    /* =====================================================
+       ABOUT
+    ===================================================== */
+    #om-mig {
+      background: var(--mint);
+      padding-block: 6rem;
+    }
+
+    .om-mig-inner {
+      display: grid;
+      grid-template-columns: 400px 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .om-mig-foto {
+      width: 400px; height: 480px;
+      background: var(--mint-dark);
+      border-radius: var(--r);
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+    .om-mig-foto img { width: 100%; height: 100%; object-fit: cover; }
+
+    .om-mig-text h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 1.25rem; }
+    .om-mig-text p { color: var(--text-muted); margin-bottom: 1rem; }
+    .om-mig-text p:last-of-type { margin-bottom: 1.75rem; }
+
+    /* =====================================================
+       THE BOOK
+    ===================================================== */
+    #boken {
+      background: var(--mint);
+      padding-block: 6rem;
+      position: relative;
+    }
+
+
+    .boken-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .boken-recensioner {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .boken-knappar-rad {
+      margin-top: 2.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    .boken-text h2 { font-size: clamp(1.8rem, 3vw, 2.6rem); margin-bottom: 1.25rem; }
+    .boken-text p { margin-bottom: 1rem; }
+    .boken-text p:last-of-type { margin-bottom: 0; }
+
+    .recensioner {
+      margin-top: 2.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .recension {
+      background: rgba(255,255,255,0.65);
+      border-left: 4px solid var(--orange);
+      border-radius: 0 var(--r) var(--r) 0;
+      padding: 1.25rem 1.5rem;
+    }
+
+    .recension blockquote {
+      font-style: italic;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      font-size: 0.97rem;
+      line-height: 1.65;
+    }
+
+    .recension cite {
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--orange);
+      font-style: normal;
+    }
+
+    .kop-knappar {
+      margin-top: 2.5rem;
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .kop-knappar .kop-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-right: 0.25rem;
+    }
+
+    .betyg-kort {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+      background: rgba(255,255,255,0.75);
+      border: 1px solid rgba(28,31,76,0.10);
+      border-radius: var(--r);
+      padding: 0.65rem 1rem;
+      text-decoration: none;
+      transition: box-shadow .2s, transform .2s;
+    }
+    .betyg-kort:hover {
+      box-shadow: 0 6px 20px rgba(28,31,76,0.12);
+      transform: translateY(-2px);
+    }
+    .betyg-plattform {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .betyg-stars { color: var(--orange); font-size: 0.95rem; letter-spacing: 0.06em; }
+    .betyg-varde {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      font-size: 1.25rem;
+      color: var(--navy);
+      line-height: 1;
+    }
+    .betyg-antal { font-family: 'Inter', sans-serif; font-size: 0.72rem; font-weight: 400; color: var(--text-muted); }
+
+    /* =====================================================
+       LECTURES
+    ===================================================== */
+    #forelasning {
+      background: var(--navy);
+      padding-block: 6rem;
+      position: relative;
+    }
+
+    #forelasning::before {
+      content: '';
+      position: absolute;
+      top: -1px; left: 0; right: 0;
+      height: 60px;
+      background: var(--mint);
+      clip-path: polygon(0 0, 100% 0, 0 100%);
+    }
+
+    #forelasning::after {
+      content: '';
+      position: absolute;
+      bottom: -1px; left: 0; right: 0;
+      height: 60px;
+      background: var(--mint);
+      clip-path: polygon(100% 0, 100% 100%, 0 100%);
+    }
+
+    .forelasning-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    #forelasning .label { color: var(--orange); }
+
+    #forelasning h2 {
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      color: #fff;
+      margin-bottom: 1.25rem;
+    }
+
+    #forelasning p { color: rgba(255,255,255,0.8); margin-bottom: 1rem; }
+    #forelasning p:last-of-type { margin-bottom: 2rem; }
+
+    .forelasning-kort {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: var(--r);
+      padding: 2rem;
+    }
+
+    .forelasning-punkt {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      color: rgba(255,255,255,0.85);
+      font-size: 0.95rem;
+    }
+    .forelasning-punkt:last-child { margin-bottom: 0; }
+
+    .punkt-dot {
+      flex-shrink: 0;
+      width: 8px; height: 8px;
+      background: var(--orange);
+      border-radius: 50%;
+      margin-top: 8px;
+    }
+
+    /* =====================================================
+       CONTACT
+    ===================================================== */
+    #kontakt {
+      background: var(--mint) url('../images/duhinner-sun.jpg') center 140% / cover no-repeat;
+      padding-block: 6rem 26vw;
+    }
+
+    .kontakt-inner {
+      max-width: 620px;
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .kontakt-inner h2 { font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 0.75rem; }
+    .kontakt-inner > p { color: var(--text-muted); margin-bottom: 2.5rem; }
+
+    .form-group {
+      text-align: left;
+      margin-bottom: 1.25rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.4rem;
+      color: var(--navy);
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      border: 2px solid #e0e0e8;
+      border-radius: var(--r);
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      color: var(--text);
+      background: #fff;
+      transition: border-color .2s;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      border-color: var(--orange);
+    }
+
+    .form-group textarea { resize: vertical; min-height: 130px; }
+
+    .form-submit { margin-top: 0.5rem; width: 100%; padding: 1rem; font-size: 1.05rem; }
+
+    /* =====================================================
+       FOOTER
+    ===================================================== */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.55);
+      font-size: 0.875rem;
+      padding-block: 2.5rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    .footer-logo {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      font-size: 1.25rem;
+      color: #fff;
+      letter-spacing: -0.01em;
+    }
+    .footer-logo em { color: var(--orange); font-style: normal; }
+
+    .footer-links { display: flex; gap: 2.2rem; list-style: none; flex-wrap: wrap; }
+    .footer-links a {
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.8);
+      transition: color .2s;
+    }
+    .footer-links a:hover { color: var(--orange); }
+
+    /* =====================================================
+       QUIZ
+    ===================================================== */
+    #quiz {
+      background: var(--cream);
+      padding-block: 6rem;
+      position: relative;
+    }
+
+    #quiz::after {
+      content: '';
+      position: absolute;
+      bottom: -1px; left: 0; right: 0;
+      height: 60px;
+      background: var(--mint);
+      clip-path: polygon(0 0, 100% 100%, 0 100%);
+    }
+
+    .quiz-inner {
+      max-width: 640px;
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .quiz-progress {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .quiz-dot {
+      width: 9px; height: 9px;
+      border-radius: 50%;
+      background: #d5d8e8;
+      transition: background .3s;
+    }
+    .quiz-dot.active { background: var(--orange); transform: scale(1.2); }
+    .quiz-dot.done   { background: var(--navy); }
+
+    .quiz-question {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 900;
+      font-size: clamp(1.55rem, 3vw, 2.2rem);
+      color: var(--navy);
+      margin-bottom: 1.75rem;
+      line-height: 1.3;
+    }
+
+    .quiz-answers {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .quiz-answer-btn {
+      width: 100%;
+      padding: 0.95rem 1.5rem;
+      border: 2px solid var(--navy);
+      border-radius: var(--r);
+      background: transparent;
+      color: var(--navy);
+      font-family: 'Inter', sans-serif;
+      font-size: 0.97rem;
+      font-weight: 500;
+      cursor: pointer;
+      text-align: left;
+      transition: background .2s, color .2s, opacity .2s;
+    }
+    .quiz-answer-btn:hover:not(:disabled) {
+      background: var(--navy);
+      color: #fff;
+    }
+    .quiz-answer-btn.selected {
+      background: var(--navy);
+      color: #fff;
+    }
+    .quiz-answer-btn.dimmed {
+      opacity: 0.3;
+      cursor: default;
+    }
+
+    .quiz-feedback {
+      display: none;
+      text-align: left;
+      background: #fff;
+      border-radius: var(--r);
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      border-left: 4px solid var(--orange);
+    }
+    .quiz-feedback.visible { display: block; }
+
+    .quiz-aha {
+      font-family: 'Nunito', sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--orange);
+      margin-bottom: 0.75rem;
+      line-height: 1.4;
+    }
+
+    .quiz-details {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+    }
+    .quiz-details summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--navy);
+      font-size: 0.88rem;
+      letter-spacing: 0.04em;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .quiz-details summary::before {
+      content: '▸';
+      color: var(--orange);
+      transition: transform .2s;
+    }
+    .quiz-details[open] summary::before { transform: rotate(90deg); }
+    .quiz-details[open] summary { margin-bottom: 0.6rem; }
+    .quiz-details p { line-height: 1.7; }
+
+    .quiz-nav {
+      display: flex;
+      justify-content: center;
+    }
+
+    .quiz-next { display: none; }
+    .quiz-next.visible { display: inline-block; }
+
+    .quiz-finish {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      gap: 1rem;
+    }
+    .quiz-finish.visible { display: flex; }
+    .quiz-finish p { color: var(--text-muted); }
+
+    /* =====================================================
+       RESPONSIVE
+    ===================================================== */
+    @media (max-width: 720px) {
+      .nav-links { display: none; }
+      .nav-burger { display: flex; }
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 58px; left: 0; right: 0;
+        background: var(--navy);
+        padding: 1.25rem 1.5rem;
+        gap: 1.1rem;
+      }
+
+      .hero-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding-block: 3.5rem 6rem;
+      }
+      .hero-book { display: flex; justify-content: center; gap: 1rem; width: 100%; }
+      .hero-book img { transform: none; width: min(170px, 42vw); }
+
+      .om-mig-inner {
+        grid-template-columns: 1fr;
+      }
+      .om-mig-foto { width: 100%; height: 220px; }
+
+      .boken-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .forelasning-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-inner { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================================================
+       NAVIGATION
+  ================================================= -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Du Hinner!</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#quiz">小测验</a></li>
+        <li><a href="#boken">关于本书</a></li>
+
+        <li><a href="#om-mig">关于作者</a></li>
+        <li><a href="#forelasning">讲座</a></li>
+        <li><a href="#kontakt">联系</a></li>
+        <li><a href="/" class="nav-lang" aria-label="Svenska" title="Svenska">🇸🇪</a></li>
+        <li><a href="/en/" class="nav-lang" aria-label="English" title="English">🇬🇧</a></li>
+        <li><span class="nav-lang" aria-label="简体中文" title="简体中文" aria-current="true">🇹🇼</span></li>
+      </ul>
+      <button class="nav-burger" id="nav-burger" aria-label="打开菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+
+  <!-- ================================================
+       HERO
+  ================================================= -->
+  <section id="hero">
+    <div class="wrap">
+      <div class="hero-inner">
+        <div class="hero-book">
+          <img src="../images/du-hinner.jpg" alt="封面：Jonas Hjalmar Blom 著《Du Hinner! 其实你不缺时间 — 掌控你的时间》" />
+          <img class="cover-zh" src="../images/du-hinner-kinesiska.jpg" alt="中文版封面 — 台湾、香港、澳门" />
+        </div>
+        <p class="hero-announce">
+          <strong>即将出版</strong>
+          <span>2026年12月出版中文版 — 台湾、香港、澳门</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       QUIZ
+  ================================================= -->
+  <section id="quiz">
+    <div class="wrap">
+      <div class="quiz-inner">
+        <p class="label">来做个小测验</p>
+        <p class="quiz-question" id="quiz-question"></p>
+        <div class="quiz-answers" id="quiz-answers"></div>
+        <div class="quiz-progress" id="quiz-progress"></div>
+        <div class="quiz-feedback" id="quiz-feedback">
+          <p class="quiz-aha" id="quiz-aha"></p>
+          <details class="quiz-details" id="quiz-details">
+            <summary>展开阅读</summary>
+            <p id="quiz-expanded"></p>
+          </details>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn btn-orange quiz-next" id="quiz-next">下一题 →</button>
+          <div class="quiz-finish" id="quiz-finish">
+            <p>你已答完全部六个问题。</p>
+            <a href="#boken" class="btn btn-orange">了解本书 ↓</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       THE BOOK
+  ================================================= -->
+  <section id="boken">
+    <div class="wrap">
+      <div class="boken-inner">
+
+        <div class="boken-text">
+          <h2>其实你不缺时间 — 掌控你的时间</h2>
+
+          <p>
+            尽管拥有的闲暇时间比以往任何时候都多，我们大多数人却总觉得时间不够用。
+            Jonas Hjalmar Blom 融合心理学、神经科学与经济学的洞见，
+            帮助我们更深入地理解自己如何感知、使用和珍惜时间——以及你该如何掌控它。
+          </p>
+          <p><em>“这本书，写给每一个曾经想过‘我没有时间’的人。”</em></p>
+          <p>
+            《Du Hinner!》以心理学研究为根基。如果你想查阅资料出处，
+            所有参考文献都可以在<a href="https://duhinner.se/referenser" style="color: var(--orange); text-decoration: underline;">这里</a>找到。
+          </p>
+        </div>
+
+        <div class="boken-recensioner">
+          <div class="recensioner">
+            <div class="recension">
+              <blockquote>
+                “这本书会让你停下来反思：构成你人生的那些时间，你究竟用来做了什么。
+                读完之后，我发现自己对日常琐事和那些容易挡在真正重要且有价值之事面前的
+                事务，有了更敏锐的觉察。”
+              </blockquote>
+              <cite>Forskning &amp; Framsteg</cite>
+            </div>
+            <div class="recension">
+              <blockquote>
+                “一本通俗易懂的书，读起来有趣，而且充满了容易理解的例子。”
+              </blockquote>
+              <cite>BTJ &nbsp;·&nbsp; 评分 4/5</cite>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- 购买 / 收听 / 评分 —— 英文版上市后启用
+      <div class="boken-knappar-rad">
+        <div class="kop-knappar">
+          <span class="kop-label">购买本书：</span>
+          <a href="https://www.bokus.com/bok/9789180067096/du-hinner-ta-makten-over-din-tid/" class="btn btn-orange" target="_blank" rel="noopener">Bokus</a>
+          <a href="https://www.adlibris.com/sv/bok/du-hinner-ta-makten-over-din-tid-9789180067096" class="btn btn-navy" target="_blank" rel="noopener">Adlibris</a>
+        </div>
+        <div class="kop-knappar">
+          <span class="kop-label">收听：</span>
+          <a href="https://www.bookbeat.com/se/book/du-hinner-1492011" class="btn btn-cream" target="_blank" rel="noopener">Bookbeat</a>
+          <a href="https://www.storytel.com/se/books/du-hinner-ta-makten-över-din-tid-9557812" class="btn btn-orange" target="_blank" rel="noopener">Storytel</a>
+        </div>
+        <div class="kop-knappar" style="align-items: flex-start;">
+          <span class="kop-label" style="padding-top: 0.7rem;">评分：</span>
+          <a href="https://www.adlibris.com/sv/bok/du-hinner-ta-makten-over-din-tid-9789180067096" class="betyg-kort" target="_blank" rel="noopener" aria-label="Adlibris：4.8/5，共 4 条评价">
+            <span class="betyg-plattform">Adlibris</span>
+            <span class="betyg-stars">★★★★★</span>
+            <span class="betyg-varde">4.8 <span class="betyg-antal">/ 5 &nbsp;·&nbsp; 4 条评价</span></span>
+          </a>
+          <a href="https://www.bokus.com/bok/9789180067096/du-hinner-ta-makten-over-din-tid/" class="betyg-kort" target="_blank" rel="noopener" aria-label="Bokus：4/5，共 3 条评价">
+            <span class="betyg-plattform">Bokus</span>
+            <span class="betyg-stars">★★★★☆</span>
+            <span class="betyg-varde">4 <span class="betyg-antal">/ 5 &nbsp;·&nbsp; 3 条评价</span></span>
+          </a>
+          <a href="https://www.bookbeat.com/se/book/du-hinner-1492011" class="betyg-kort" target="_blank" rel="noopener" aria-label="BookBeat：4.3/5，共 280 条评价">
+            <span class="betyg-plattform">BookBeat</span>
+            <span class="betyg-stars">★★★★☆</span>
+            <span class="betyg-varde">4.3 <span class="betyg-antal">/ 5 &nbsp;·&nbsp; 280 条评价</span></span>
+          </a>
+          <a href="https://www.storytel.com/se/books/du-hinner-ta-makten-%C3%B6ver-din-tid-9557812" class="betyg-kort" target="_blank" rel="noopener" aria-label="Storytel：4.3/5，共 61 条评价">
+            <span class="betyg-plattform">Storytel</span>
+            <span class="betyg-stars">★★★★☆</span>
+            <span class="betyg-varde">4.3 <span class="betyg-antal">/ 5 &nbsp;·&nbsp; 61 条评价</span></span>
+          </a>
+        </div>
+      </div>
+      -->
+
+    </div>
+  </section>
+
+
+
+  <!-- ================================================
+       ABOUT
+  ================================================= -->
+  <section id="om-mig">
+    <div class="wrap">
+      <div class="om-mig-inner">
+
+        <div class="om-mig-foto">
+          <img src="../images/jonas.jpg" alt="Jonas Hjalmar Blom 的照片" />
+        </div>
+
+        <div class="om-mig-text">
+          <h2>Jonas Hjalmar Blom</h2>
+          <p>
+            Jonas Hjalmar Blom 是执业心理学家、心理学博士、讲师，
+            长期关注我们与时间的关系——以及为什么我们总觉得时间不够用。
+          </p>
+          <p>
+            通过研究、著作和讲座，他帮助个人与组织理解自己的时间体验
+            与时间文化，探索更有意义的生活与工作方式。
+          </p>
+          <a href="https://jonashjalmarblom.se" class="btn btn-navy" target="_blank" rel="noopener">
+            了解更多关于 Jonas →
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       LECTURES
+  ================================================= -->
+  <section id="forelasning">
+    <div class="wrap">
+      <div class="forelasning-inner">
+
+        <div>
+          <h2>讲座</h2>
+          <p>
+            想让同事和员工对“时间匮乏”获得全新视角，
+            觉察组织的时间文化，或真正明白“挤出时间”意味着什么？
+            <br><br>
+            Jonas 为企业、公共机构和图书馆举办讲座——始终以研究为基础，始终引人入胜。
+          </p>
+          <a href="#kontakt" class="btn btn-orange">联系 Jonas</a>
+        </div>
+
+        <div class="forelasning-kort">
+          <div class="forelasning-punkt">
+            <span class="punkt-dot"></span>
+            <span>为什么尽管闲暇时间比以往任何时候都多，我们仍感到时间匮乏</span>
+          </div>
+          <div class="forelasning-punkt">
+            <span class="punkt-dot"></span>
+            <span>我们都会落入的时间陷阱——以及如何走出它们</span>
+          </div>
+          <div class="forelasning-punkt">
+            <span class="punkt-dot"></span>
+            <span>讲座一结束就能付诸实践的实用洞见</span>
+          </div>
+          <div class="recension" style="margin-top: 1.5rem;">
+            <blockquote>
+              “对我们而言，这场讲座非常有价值：它让我们加深了对自己与时间关系的理解，
+              还让我们带回了几件属于自己的“时间机器”小工具。
+              <br><br>
+              非常感谢你，Jonas！”
+            </blockquote>
+            <cite>Patric Broman，New Wave Group</cite>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       CONTACT
+  ================================================= -->
+  <section id="kontakt">
+    <div class="wrap">
+      <div class="kontakt-inner">
+        <h2>联系</h2>
+        <p>想预约讲座、提出问题，还是只想打个招呼？</p>
+
+        <form action="https://formspree.io/f/xzdkypwp" method="POST">
+          <input type="hidden" name="language" value="简体中文" />
+
+          <div class="form-group">
+            <label for="namn">姓名</label>
+            <input type="text" id="namn" name="namn" placeholder="你的姓名" required />
+          </div>
+
+          <div class="form-group">
+            <label for="epost">邮箱</label>
+            <input type="email" id="epost" name="epost" placeholder="your@email.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="amne">主题</label>
+            <select id="amne" name="amne">
+              <option value="">请选择主题…</option>
+              <option value="forelasning">预约讲座</option>
+              <option value="boken">关于本书的问题</option>
+              <option value="media">媒体 / 采访</option>
+              <option value="annat">其他</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="meddelande">留言</label>
+            <textarea id="meddelande" name="meddelande" placeholder="详细说说吧…" required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-orange form-submit">发送留言</button>
+
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ================================================
+       FOOTER
+  ================================================= -->
+  <footer>
+    <div class="wrap">
+      <div class="footer-inner">
+        <span class="footer-logo">Du Hinner!</span>
+        <ul class="footer-links">
+          <li><a href="#boken">本书</a></li>
+          <li><a href="#om-mig">关于作者</a></li>
+          <li><a href="#forelasning">讲座</a></li>
+          <li><a href="#kontakt">联系</a></li>
+          <li><a href="/referenser/">参考文献</a></li>
+          <li><a href="https://jonashjalmarblom.se" target="_blank" rel="noopener">jonashjalmarblom.se</a></li>
+        </ul>
+        <span>&copy; <span id="year"></span> Jonas Hjalmar Blom 版权所有</span>
+      </div>
+    </div>
+  </footer>
+
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // ── Quiz ──────────────────────────────────────────
+    const quizData = [
+      {
+        q: "你有时间做自己想做的事吗？",
+        answers: [
+          { text: "有", aha: "恭喜你——你是少数觉得时间够用的人之一。", expanded: "约60%的人感到时间不够用，不得不放弃一些自己想做的事。然而，随着节假日增多、假期延长、人均寿命提高，我们拥有的空闲时间比以往任何时候都多。" },
+          { text: "没有",  aha: "你属于大多数人。", expanded: "约60%的人感到时间不够用，不得不放弃一些自己想做的事。然而，随着节假日增多、假期延长、人均寿命提高，我们拥有的空闲时间比以往任何时候都多。" }
+        ]
+      },
+      {
+        q: "你做事通常比大多数人快还是慢？",
+        answers: [
+          { text: "更快", aha: "你可能完成的事情更多——但也会犯更多错。", expanded: "人（还有其他动物——比如榛睡鼠！）有着不同的生活节奏与步调。手脚快的人自然做得更多，但也更容易出错；动作慢的人往往思维更灵活、成果质量更高——尽管完成的总量可能少一些。" },
+          { text: "更慢", aha: "你可能更细致——但效率也许会低一些。", expanded: "人（还有其他动物——比如榛睡鼠！）有着不同的生活节奏与步调。手脚快的人自然做得更多，但也更容易出错；动作慢的人往往思维更灵活、成果质量更高——尽管完成的总量可能少一些。" }
+        ]
+      },
+      {
+        q: "下面哪句话最能引起你的共鸣？",
+        answers: [
+          { text: "我们正在接近周末", aha: "你似乎用“自我移动隐喻”来理解时间。",  expanded: "人们用不同的隐喻来理解时间：追赶时间，好像时间是猎物；攒下时间，好像时间是金钱；或者说时间像一列飞驰的列车朝我们驶来。我们谈论时间的方式，也会塑造我们对时间的掌控感。" },
+          { text: "周末正在向我们走来",    aha: "你似乎用“时间移动隐喻”来理解时间。", expanded: "人们用不同的隐喻来理解时间：追赶时间，好像时间是猎物；攒下时间，好像时间是金钱；或者说时间像一列飞驰的列车朝我们驶来。我们谈论时间的方式，也会塑造我们对时间的掌控感。" }
+        ]
+      },
+      {
+        q: "你通常什么时候吃午饭？",
+        answers: [
+          { text: "饿了才吃",                   aha: "你似乎按“事件时间”生活——让感觉来决定什么时候做某件事才合适。", expanded: "人和文化往往倾向于“钟表时间”或“事件时间”。要么让时钟决定何时起床、吃饭、碰面、下班——要么睡到自然醒、饿了再吃、人到齐了再开会、做完了就停手。这两种方式各有利弊。" },
+          { text: "按日历上安排的时间吃", aha: "你似乎按“钟表时间”生活——让时钟来决定什么时候做某件事才合适。",   expanded: "人和文化往往倾向于“钟表时间”或“事件时间”。要么让时钟决定何时起床、吃饭、碰面、下班——要么睡到自然醒、饿了再吃、人到齐了再开会、做完了就停手。这两种方式各有利弊。" }
+        ]
+      },
+      {
+        q: "你会想到未来的自己吗？",
+        answers: [
+          { text: "会", aha: "你似乎感受到此刻的自己与未来的自己之间存在联系。", expanded: "对大多数人来说，未来的自己就像一个尚未谋面的陌生人——往前想几十年对我们来说并不自然。但那些愿意思考遥远未来的人，往往能获得更清晰的方向感和目标感，以及更强烈的生活意义感。" },
+          { text: "不会",  aha: "你似乎很专注于当下，不太会去想遥远的未来。", expanded: "对大多数人来说，未来的自己就像一个尚未谋面的陌生人——往前想几十年对我们来说并不自然。但那些愿意思考遥远未来的人，往往能获得更清晰的方向感和目标感，以及更强烈的生活意义感。" }
+        ]
+      },
+      {
+        q: "时间紧张时，你通常会关注什么？",
+        answers: [
+          { text: "紧急的事",    aha: "这很正常——时间不够时，大家往往会优先处理最紧迫的事。", expanded: "时间特别紧张时，很难分清什么是重要的、什么只是紧急的。很多人会埋头苦干、硬扛过去，却忘了问自己：此刻正赶着做的这件事，真的值得做吗？" },
+          { text: "重要的事", aha: "看来时间再紧张，你也能保持冷静。", expanded: "时间特别紧张时，很难分清什么是重要的、什么只是紧急的。很多人会埋头苦干、硬扛过去，却忘了问自己：此刻正赶着做的这件事，真的值得做吗？" }
+        ]
+      }
+    ];
+
+    const [firstQ, ...restQ] = quizData;
+    const shuffled = [firstQ, ...restQ.sort(() => Math.random() - 0.5)];
+    let quizCurrent = 0;
+
+    const qEl         = document.getElementById('quiz-question');
+    const aEl         = document.getElementById('quiz-answers');
+    const feedbackEl  = document.getElementById('quiz-feedback');
+    const ahaEl       = document.getElementById('quiz-aha');
+    const expandedEl  = document.getElementById('quiz-expanded');
+    const detailsEl   = document.getElementById('quiz-details');
+    const nextBtn     = document.getElementById('quiz-next');
+    const finishEl    = document.getElementById('quiz-finish');
+    const progressEl  = document.getElementById('quiz-progress');
+
+    function renderProgress() {
+      progressEl.innerHTML = '';
+      shuffled.forEach((_, i) => {
+        const dot = document.createElement('span');
+        dot.className = 'quiz-dot' +
+          (i < quizCurrent ? ' done' : i === quizCurrent ? ' active' : '');
+        progressEl.appendChild(dot);
+      });
+    }
+
+    function renderQuestion() {
+      const item = shuffled[quizCurrent];
+      qEl.textContent = item.q;
+      aEl.innerHTML = '';
+      feedbackEl.classList.remove('visible');
+      nextBtn.classList.remove('visible');
+      finishEl.classList.remove('visible');
+
+      item.answers.forEach((ans, i) => {
+        const btn = document.createElement('button');
+        btn.className = 'quiz-answer-btn';
+        btn.textContent = ans.text;
+        btn.addEventListener('click', () => selectAnswer(i));
+        aEl.appendChild(btn);
+      });
+
+      renderProgress();
+    }
+
+    function selectAnswer(idx) {
+      const ans  = shuffled[quizCurrent].answers[idx];
+      const btns = aEl.querySelectorAll('.quiz-answer-btn');
+      btns.forEach((btn, i) => {
+        btn.disabled = true;
+        btn.classList.add(i === idx ? 'selected' : 'dimmed');
+      });
+
+      ahaEl.textContent      = ans.aha;
+      expandedEl.textContent = ans.expanded;
+      detailsEl.removeAttribute('open');
+      feedbackEl.classList.add('visible');
+
+      if (quizCurrent < shuffled.length - 1) {
+        nextBtn.classList.add('visible');
+      } else {
+        finishEl.classList.add('visible');
+      }
+    }
+
+    nextBtn.addEventListener('click', () => {
+      quizCurrent++;
+      renderQuestion();
+    });
+
+    renderQuestion();
+
+    // Hamburger menu
+    const burger = document.getElementById('nav-burger');
+    const navLinks = document.getElementById('nav-links');
+    burger.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a =>
+      a.addEventListener('click', () => navLinks.classList.remove('open'))
+    );
+  </script>
+
+</body>
+</html>
