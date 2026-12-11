@@ -95,6 +95,7 @@ Klart och pushat till `main` (live på duhinner.se):
 
 - [x] Tre kinesiska versioner live + flaggväxling i nav på alla 5 sidor: `/zh/` (förenklad, 🇨🇳), `/zh-hant/` (traditionell/Taiwan, 🇹🇼), `/zh-hk/` (kantonesiska/HK, 🇭🇰) — `noindex` bort, hreflang, sitemap (inkl. `/en/`) med lastmod 2026-12-11
 - [x] Fixade pre-existing JS-syntaxfel i en/index.html quizzen (oescaperade citattecken runt "moving-ego/time metaphor" → typografiska citat; node --check OK)
+- [x] Språkväljaren är nu en dropdown (bara aktuell flagga + ▾ syns; öppnas på hover/focus) på alla 5 sidor, commit cb8bd69
 
 Kvar:
 - [ ] Kinesisk domän som pekar mot duhinner.se (framtida)
