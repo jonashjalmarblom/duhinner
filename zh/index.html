@@ -206,6 +206,47 @@
     }
     .nav-links .nav-lang:hover { color: rgba(255,255,255,0.8); }
 
+    .lang-menu { position: relative; }
+    .lang-btn { cursor: pointer; background: none; border: none; padding: 0; font: inherit; }
+    .lang-dropdown {
+      display: none;
+      position: absolute;
+      right: 0; top: calc(100% + 0.75rem);
+      list-style: none;
+      margin: 0; padding: 0.5rem;
+      background: var(--navy);
+      border-radius: 8px;
+      box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+      min-width: 11rem;
+      z-index: 300;
+    }
+    .lang-menu:hover .lang-dropdown,
+    .lang-menu:focus-within .lang-dropdown { display: block; }
+    .lang-dropdown .nav-lang {
+      display: flex; align-items: center; gap: 0.5rem;
+      padding: 0.45rem 0.6rem;
+      border-radius: 5px;
+      font-size: 0.95rem;
+      text-transform: none;
+      letter-spacing: 0;
+      line-height: 1.4;
+      color: rgba(255,255,255,0.85);
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .lang-dropdown a.nav-lang:hover { background: rgba(255,255,255,0.1); color: #fff; }
+    .lang-dropdown .current { color: var(--orange); font-weight: 700; }
+
+    @media (max-width: 768px) {
+      .lang-dropdown {
+        position: static;
+        box-shadow: none;
+        background: transparent;
+        padding: 0.25rem 0 0.25rem 1rem;
+        min-width: 0;
+      }
+    }
+
     .nav-burger {
       display: none;
       flex-direction: column;
@@ -817,11 +858,16 @@
         <li><a href="#om-mig">关于作者</a></li>
         <li><a href="#forelasning">讲座</a></li>
         <li><a href="#kontakt">联系</a></li>
-        <li><a href="/" class="nav-lang" aria-label="Svenska" title="Svenska">🇸🇪</a></li>
-        <li><a href="/en/" class="nav-lang" aria-label="English" title="English">🇬🇧</a></li>
-        <li><span class="nav-lang" aria-label="简体中文" title="简体中文" aria-current="true">🇨🇳</span></li>
-        <li><a href="/zh-hant/" class="nav-lang" aria-label="繁體中文" title="繁體中文">🇹🇼</a></li>
-        <li><a href="/zh-hk/" class="nav-lang" aria-label="粵語（香港）" title="粵語（香港）">🇭🇰</a></li>
+        <li class="lang-menu">
+          <button type="button" class="nav-lang lang-btn" aria-haspopup="true" aria-label="语言">🇨🇳 ▾</button>
+          <ul class="lang-dropdown">
+            <li><a href="/" class="nav-lang">🇸🇪 Svenska</a></li>
+            <li><a href="/en/" class="nav-lang">🇬🇧 English</a></li>
+            <li><span class="nav-lang current" aria-current="true">🇨🇳 简体中文</span></li>
+            <li><a href="/zh-hant/" class="nav-lang">🇹🇼 繁體中文</a></li>
+            <li><a href="/zh-hk/" class="nav-lang">🇭🇰 粵語（香港）</a></li>
+          </ul>
+        </li>
       </ul>
       <button class="nav-burger" id="nav-burger" aria-label="打开菜单">
         <span></span><span></span><span></span>
