@@ -90,3 +90,11 @@ Klart och pushat till `main` (live på duhinner.se):
 - [ ] Kinesisk domän som pekar mot duhinner.se (separat uppgift senare)
 - [ ] `duhinner-chat/data/chunks.json` medvetet orörd (citat från boken)
 - [ ] SSH till GitHub konfigurerat (`~/.ssh/config`), push fungerar
+
+## Session 2026-12-11 (kinesiska språkversioner live)
+
+- [x] Tre kinesiska versioner live + flaggväxling i nav på alla 5 sidor: `/zh/` (förenklad, 🇨🇳), `/zh-hant/` (traditionell/Taiwan, 🇹🇼), `/zh-hk/` (kantonesiska/HK, 🇭🇰) — `noindex` bort, hreflang, sitemap (inkl. `/en/`) med lastmod 2026-12-11
+- [x] Fixade pre-existing JS-syntaxfel i en/index.html quizzen (oescaperade citattecken runt "moving-ego/time metaphor" → typografiska citat; node --check OK)
+
+Kvar:
+- [ ] Kinesisk domän som pekar mot duhinner.se (framtida)
