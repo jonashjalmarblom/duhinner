@@ -99,3 +99,4 @@ Klart och pushat till `main` (live på duhinner.se):
 
 Kvar:
 - [ ] Kinesisk domän som pekar mot duhinner.se (framtida)
+- [ ] Översätt referenssidan (`referenser/index.html`, duhinner.se/referenser) till en, zh, zh-hant och zh-hk — senare, ej bråttom
